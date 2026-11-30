@@ -9,7 +9,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28",
+    "httpx>=0.29.0",
     "hypothesis>=6.122",
     "mypy>=1.14",
     "pre-commit>=4.0",
