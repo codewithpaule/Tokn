@@ -8,7 +8,7 @@ dependencies = [
     "tokn-core",
     "tokn-infra",
     "argon2-cffi>=23.1",
-    "fastapi>=0.115",
+    "fastapi>=0.165.1",
     "jinja2>=3.1",
     "pydantic-settings>=2.6",
     "python-multipart>=0.0.18",
