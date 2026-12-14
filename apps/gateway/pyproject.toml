@@ -8,7 +8,7 @@ dependencies = [
     "tokn-core",
     "tokn-infra",
     "fastapi>=0.115",
-    "httpx>=0.28",
+    "httpx>=0.29.0",
     "pydantic-settings>=2.6",
     "uvicorn>=0.32",
 ]
