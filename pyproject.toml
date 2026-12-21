@@ -9,14 +9,14 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28",
-    "hypothesis>=6.122",
-    "mypy>=1.14",
+    "httpx>=0.29.0",
+    "hypothesis>=6.177.1",
+    "mypy>=2.5.0",
     "pre-commit>=4.0",
     "pytest>=8.3",
     "pytest-asyncio>=0.25",
     "pytest-cov>=6.0",
-    "ruff>=0.9",
+    "ruff>=0.17.8",
 ]
 
 [tool.uv]
